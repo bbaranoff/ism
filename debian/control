@@ -1,0 +1,15 @@
+Source: osmo-banc-ism
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/ism
+Rules-Requires-Root: no
+
+Package: osmo-banc-ism
+Architecture: all
+Depends: ${misc:Depends}, bash, python3
+Description: GSM bench module ism: the SMS text over an ISM radio link, the signalling staying on IP (--payload-ism)
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/ism.
